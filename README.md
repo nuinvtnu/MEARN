@@ -1,4 +1,5 @@
-# MEARN: Enhancing B-cell Epitope Prediction with ESM-Derived Protein Embeddings and Attention-Residual Neural Network
+# MEARN: Enhancing B-cell Epitope Prediction with ESM-Derived Protein Embeddings and a Neural Network Combining Learned Transformations and Residual Connections
+
 ## Overview
 This repository provides the implementation of MEARN, an Attention–Residual neural network for linear B-cell epitope prediction using protein embeddings extracted from the ESM-2 protein language model.  
 All experimental results reported in the manuscript can be reproduced using the provided scripts and trained model.  
