@@ -1,7 +1,9 @@
 # MEARN: Enhancing B-cell Epitope Prediction with ESM-Derived Protein Embeddings and a Neural Network Combining Learned Transformations and Residual Connections
 
 ## Overview
-This repository provides the implementation of MEARN, a neural network that combines learned transformations and residual connections for linear B-cell epitope prediction using protein embeddings derived from the ESM-2 protein language model. All experimental results reported in the manuscript can be reproduced using the provided scripts and trained model.  The final trained model weights are provided in HDF5 (.h5) format, while the complete network architecture and evaluation pipeline are fully defined in the source code.
+This repository provides the implementation of MEARN, a neural network that combines learned transformations and residual connections for linear B-cell epitope prediction using protein embeddings derived from the ESM-2 protein language model. 
+All experimental results reported in the manuscript can be reproduced using the provided scripts and trained model. 
+The final trained model weights are provided in HDF5 (.h5) format, while the complete network architecture and evaluation pipeline are fully defined in the source code.
 ## Requirements
 - Python ≥ 3.8
 - PyTorch ≥ 1.12
